@@ -1,5 +1,3 @@
-# Starting software on Rigatoniv with Jetson Orin Nano
-
 These are the steps to launch ROS2 code on Rigatoniv.
 
 ## Mount Jetson
